@@ -11,7 +11,7 @@
   "dependencies": {
     "date-fns": "^4.1.0",
     "gray-matter": "^4.0.3",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "nodemailer": "^7.0.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
@@ -26,7 +26,6 @@
     "remark-rehype": "^11.1.2",
     "vercel": "^46.0.5",
     "unified": "^11.0.5"
-
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
